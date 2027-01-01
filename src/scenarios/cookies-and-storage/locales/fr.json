@@ -48,7 +48,7 @@
   },
   "session": {
     "title": "Session uniquement",
-    "explanation": "Cette note est enregistrée dans sessionStorage : elle est conservée lors d'un rechargement de la page, mais pas dans un nouvel onglet.",
+    "explanation": "Cette note est enregistrée dans sessionStorage. Elle est conservée après un rechargement, et un onglet ouvert indépendamment démarre sans note.",
     "label": "Note de session",
     "save": "Enregistrer la note",
     "empty": "Rien d'enregistré dans cet onglet",

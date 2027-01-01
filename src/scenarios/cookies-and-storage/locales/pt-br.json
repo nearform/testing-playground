@@ -48,7 +48,7 @@
   },
   "session": {
     "title": "Somente nesta sessão",
-    "explanation": "Esta nota é salva no sessionStorage, então é mantida quando a página é recarregada, mas não em uma nova aba.",
+    "explanation": "Esta nota é salva no sessionStorage. Ela é mantida ao recarregar a página, e uma aba aberta de forma independente começa sem nota.",
     "label": "Nota da sessão",
     "save": "Salvar nota",
     "empty": "Nada salvo nesta aba",

@@ -48,7 +48,7 @@
   },
   "session": {
     "title": "Session only",
-    "explanation": "This note is saved in sessionStorage, so it is kept when the page is reloaded but not in a new tab.",
+    "explanation": "This note is saved in sessionStorage. It survives a reload, and a tab opened independently starts with an empty note.",
     "label": "Session note",
     "save": "Save note",
     "empty": "Nothing saved in this tab",
